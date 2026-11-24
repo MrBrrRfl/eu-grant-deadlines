@@ -1,0 +1,42 @@
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+============================================================
+
+This licence applies to the DATA in this repository (everything under
+`data/`: `deadlines.csv`, `deadlines.json`, `changes.csv`, `changes.json`).
+The scripts under `scripts/` are licensed separately — see `LICENSE-CODE`
+(MIT).
+
+The data in this repository is derived from content published by the
+European Commission on the Funding & Tenders Portal
+(https://ec.europa.eu/info/funding-tenders/opportunities/portal/). Per the
+EU's general legal notice (https://european-union.europa.eu/legal-notice_en)
+and Commission Decision 2011/833/EU of 12 December 2011 on the reuse of
+Commission documents, content owned by the EU on its websites is licensed
+under CC BY 4.0 unless otherwise indicated. This repository reuses that
+content under the same licence and extends it to its own compilation
+(the derived CSV/JSON files) on the same terms.
+
+You are free to:
+
+  - Share — copy and redistribute the material in any medium or format
+  - Adapt — remix, transform, and build upon the material
+  - for any purpose, even commercially.
+
+Under the following terms:
+
+  - Attribution — You must give appropriate credit to the European
+    Commission as the original source of the underlying data, and to
+    Grantline (https://grantline.org) as the compiler of this dataset,
+    provide a link to this licence, and indicate if changes were made.
+    You may do so in any reasonable manner, but not in any way that
+    suggests the licensor endorses you or your use.
+  - No additional restrictions — You may not apply legal terms or
+    technological measures that legally restrict others from doing
+    anything the licence permits.
+
+No warranties are given. The licence may not give you all of the
+permissions necessary for your intended use; other rights, such as
+publicity, privacy, or moral rights, may limit how you use the material.
+
+Full legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
