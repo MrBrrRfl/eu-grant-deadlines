@@ -55,7 +55,8 @@ and is not an excerpt of it.
 
 ## Reuse and licence
 
-Commission-owned content on this website's domains is licensed under
+Commission-owned content published on the Commission's websites is licensed
+under
 **Creative Commons Attribution 4.0 International (CC BY 4.0)**, per
 Commission Decision 2011/833/EU and the EU's general legal notice
 (https://european-union.europa.eu/legal-notice_en, verified 2026-11-20).
