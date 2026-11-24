@@ -1,7 +1,7 @@
 {
  "generated_at": "2026-11-24",
  "source": "European Commission, Funding & Tenders Portal — https://ec.europa.eu/info/funding-tenders/opportunities/portal/ (scheduling facts only: code, title, programme, deadline, status, verification date; no eligibility or consortium analysis)",
- "row_count": 41,
+ "row_count": 45,
  "rows": [
   {
    "code": "HORIZON-EIC-2026-ACCELERATOR-01",
@@ -70,6 +70,17 @@
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2026-accelerator-01"
   },
   {
+   "code": "HORIZON-EIC-2027-ACCELERATOR-01",
+   "title": "EIC Accelerator — Open",
+   "programme": "EIC Accelerator",
+   "programme_slug": "eic-accelerator",
+   "deadline_date": "2027-11-04",
+   "deadline_label": "4 November 2027",
+   "status": "Open",
+   "verified_on": "2026-11-12",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/horizon-eic-2027-accelerator-01.json"
+  },
+  {
    "code": "HORIZON-EIC-2026-PATHFINDERCHALLENGES-01-01",
    "title": "EIC Pathfinder Challenges — Advanced Materials for Miniaturised Energy Harvesting Systems",
    "programme": "EIC Pathfinder Challenges",
@@ -103,6 +114,28 @@
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2026-pathfinderchallenges-01-03"
   },
   {
+   "code": "HORIZON-EIC-2027-PATHFINDEROPEN-two-stage",
+   "title": "EIC Pathfinder Open 2027",
+   "programme": "EIC Pathfinder Open",
+   "programme_slug": "eic-pathfinder-open",
+   "deadline_date": "2027-09-16",
+   "deadline_label": "16 September 2027",
+   "status": "Forthcoming",
+   "verified_on": "2026-11-12",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/horizon-eic-2027-pathfinderopen-two-stage.json"
+  },
+  {
+   "code": "HORIZON-EIC-2027-DEFENCE-01",
+   "title": "EIC STEP Defence Scale Up 2027",
+   "programme": "EIC STEP Defence Scale Up",
+   "programme_slug": "eic-step-defence-scale-up",
+   "deadline_date": "2027-06-01",
+   "deadline_label": "1 June 2027",
+   "status": "Forthcoming",
+   "verified_on": "2026-11-12",
+   "source_url": "https://eic.ec.europa.eu/eic-funding-opportunities/eic-step-scale-defence_en"
+  },
+  {
    "code": "HORIZON-EIC-2026-STEP",
    "title": "EIC STEP Scale Up",
    "programme": "EIC STEP Scale Up",
@@ -112,6 +145,17 @@
    "status": "Closed",
    "verified_on": "2026-11-12",
    "source_url": "https://eic.ec.europa.eu/eic-funding-opportunities/step-scale_en"
+  },
+  {
+   "code": "HORIZON-EIC-2027-STEP",
+   "title": "EIC STEP Scale Up 2027",
+   "programme": "EIC STEP Scale Up",
+   "programme_slug": "eic-step-scale-up",
+   "deadline_date": "2027-11-24",
+   "deadline_label": "24 November 2027",
+   "status": "Open",
+   "verified_on": "2026-11-12",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2027-step"
   },
   {
    "code": "HORIZON-CL4-2027-01-MAT-PROD-02",
