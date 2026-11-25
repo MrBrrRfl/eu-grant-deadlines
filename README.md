@@ -27,9 +27,9 @@ are the Commission's own; nothing here is Grantline's interpretation.
 
 ## Update frequency
 
-Checked weekly, after Grantline's own weekly scan of the portal. This
-repository is not yet wired to that scan (manual export for now) — each
-dataset's `generated_at` field states when it was last regenerated.
+Updated automatically after Grantline's weekly scan of the portal (Monday
+night, CET), only when the data changed and the checks pass. Each dataset's
+`generated_at` field states when it was last regenerated.
 
 ## Scope and limits
 
