@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-25",
+ "generated_at": "2026-11-30",
  "source": "European Commission, Funding & Tenders Portal, topicDetails JSON and weekly comparison against it — same data behind https://grantline.org/changes/",
- "row_count": 40,
+ "row_count": 42,
  "rows": [
   {
    "date": "2025-11-07",
@@ -442,6 +442,28 @@
    "after": "1",
    "changelog": "Japan: “Following the Association of Japan to Horizon Europe, participation in this topic is extended to legal entities established in Japan.” Australia: “The list of eligible countries is extended to Australia, subject to transitional arrangements. Applicants from Australia are already treated as if Australia was an associated country throughout the process, from admissibility and eligibility to  [...]",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-space-03-12"
+  },
+  {
+   "date": "2026-11-30",
+   "date_precision": "detected_weekly",
+   "programme_code": "HORIZON-EIC-2026-ACCELERATOR-01",
+   "field": "stato",
+   "field_label": "Status",
+   "before": "Open",
+   "after": "Closed",
+   "changelog": "",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2026-accelerator-01"
+  },
+  {
+   "date": "2026-11-30",
+   "date_precision": "detected_weekly",
+   "programme_code": "HORIZON-EIC-2026-STEP",
+   "field": "stato",
+   "field_label": "Status",
+   "before": "Open",
+   "after": "Closed",
+   "changelog": "",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2026-step"
   }
  ]
 }

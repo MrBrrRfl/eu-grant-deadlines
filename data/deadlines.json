@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-25",
+ "generated_at": "2026-11-30",
  "source": "European Commission, Funding & Tenders Portal — https://ec.europa.eu/info/funding-tenders/opportunities/portal/ (scheduling facts only: code, title, programme, deadline, status, verification date; no eligibility or consortium analysis)",
  "row_count": 45,
  "rows": [
@@ -120,7 +120,7 @@
    "programme_slug": "eic-pathfinder-open",
    "deadline_date": "2027-09-16",
    "deadline_label": "16 September 2027",
-   "status": "Forthcoming",
+   "status": "Open",
    "verified_on": "2026-11-12",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/horizon-eic-2027-pathfinderopen-two-stage.json"
   },
@@ -165,7 +165,7 @@
    "deadline_date": "2027-02-02",
    "deadline_label": "2 February 2027, 17:00 (Brussels)",
    "status": "Open",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-02"
   },
   {
@@ -176,7 +176,7 @@
    "deadline_date": "2027-02-02",
    "deadline_label": "2 February 2027, 17:00 (Brussels)",
    "status": "Open",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-08"
   },
   {
@@ -187,7 +187,7 @@
    "deadline_date": "2027-02-02",
    "deadline_label": "2 February 2027, 17:00 (Brussels)",
    "status": "Open",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-16"
   },
   {
@@ -198,7 +198,7 @@
    "deadline_date": "2027-02-02",
    "deadline_label": "2 February 2027, 17:00 (Brussels)",
    "status": "Open",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-22"
   },
   {
@@ -209,7 +209,7 @@
    "deadline_date": "2027-02-02",
    "deadline_label": "2 February 2027, 17:00 (Brussels)",
    "status": "Open",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-01-mat-prod-49"
   },
   {
@@ -220,7 +220,7 @@
    "deadline_date": "2027-03-18",
    "deadline_label": "18 March 2027, 17:00 (Brussels)",
    "status": "Open",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-data-08"
   },
   {
@@ -231,7 +231,7 @@
    "deadline_date": "2027-03-18",
    "deadline_label": "18 March 2027, 17:00 (Brussels)",
    "status": "Open",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-data-09"
   },
   {
@@ -242,7 +242,7 @@
    "deadline_date": "2027-03-18",
    "deadline_label": "18 March 2027, 17:00 (Brussels)",
    "status": "Open",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-04-digital-emerging-05"
   },
   {
@@ -253,7 +253,7 @@
    "deadline_date": "2027-09-02",
    "deadline_label": "2 September 2027, 17:00 (Brussels)",
    "status": "Forthcoming",
-   "verified_on": "2026-11-24",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-space-03-12"
   },
   {
@@ -264,7 +264,7 @@
    "deadline_date": "2027-09-02",
    "deadline_label": "2 September 2027, 17:00 (Brussels)",
    "status": "Forthcoming",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl4-2027-space-03-34"
   },
   {
@@ -275,7 +275,7 @@
    "deadline_date": "2026-12-01",
    "deadline_label": "1 December 2026, 17:00 (Brussels) — call open since 4 August 2026",
    "status": "Open",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-05"
   },
   {
@@ -286,7 +286,7 @@
    "deadline_date": "2026-12-01",
    "deadline_label": "1 December 2026, 17:00 (Brussels) — call open since 4 August 2026",
    "status": "Open",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-06"
   },
   {
@@ -297,7 +297,7 @@
    "deadline_date": "2027-03-31",
    "deadline_label": "31 March 2027, 17:00 (Brussels)",
    "status": "Forthcoming",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d2-05"
   },
   {
@@ -308,7 +308,7 @@
    "deadline_date": "2027-03-31",
    "deadline_label": "31 March 2027, 17:00 (Brussels)",
    "status": "Forthcoming",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d2-06"
   },
   {
@@ -319,7 +319,7 @@
    "deadline_date": "2027-03-31",
    "deadline_label": "31 March 2027, 17:00 (Brussels)",
    "status": "Forthcoming",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-07"
   },
   {
@@ -330,7 +330,7 @@
    "deadline_date": "2027-03-31",
    "deadline_label": "31 March 2027, 17:00 (Brussels)",
    "status": "Forthcoming",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-24"
   },
   {
@@ -341,7 +341,7 @@
    "deadline_date": "2027-03-31",
    "deadline_label": "31 March 2027, 17:00 (Brussels)",
    "status": "Forthcoming",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-30"
   },
   {
@@ -352,7 +352,7 @@
    "deadline_date": "2027-04-14",
    "deadline_label": "14 April 2027, 17:00 (Brussels)",
    "status": "Forthcoming",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-05"
   },
   {
@@ -363,7 +363,7 @@
    "deadline_date": "2027-04-14",
    "deadline_label": "14 April 2027, 17:00 (Brussels)",
    "status": "Forthcoming",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-06"
   },
   {
@@ -374,7 +374,7 @@
    "deadline_date": "2027-04-14",
    "deadline_label": "14 April 2027, 17:00 (Brussels)",
    "status": "Forthcoming",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-18"
   },
   {
@@ -385,7 +385,7 @@
    "deadline_date": "2027-09-15",
    "deadline_label": "15 September 2027, 17:00 (Brussels)",
    "status": "Forthcoming",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-05-d2-08"
   },
   {
@@ -396,7 +396,7 @@
    "deadline_date": "2027-12-01",
    "deadline_label": "1 December 2027, 17:00 (Brussels)",
    "status": "Forthcoming",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-07-d3-16"
   },
   {
@@ -407,7 +407,7 @@
    "deadline_date": "2027-09-22",
    "deadline_label": "22 September 2027, 17:00 (Brussels)",
    "status": "Forthcoming",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-01-circbio-01"
   },
   {
@@ -418,7 +418,7 @@
    "deadline_date": "2027-09-22",
    "deadline_label": "22 September 2027, 17:00 (Brussels)",
    "status": "Forthcoming",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-01-circbio-02"
   },
   {
@@ -429,7 +429,7 @@
    "deadline_date": "2027-09-22",
    "deadline_label": "22 September 2027, 17:00 (Brussels)",
    "status": "Forthcoming",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-01-circbio-07"
   },
   {
@@ -440,7 +440,7 @@
    "deadline_date": "2027-09-22",
    "deadline_label": "22 September 2027, 17:00 (Brussels)",
    "status": "Forthcoming",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-01-circbio-08"
   },
   {
@@ -451,7 +451,7 @@
    "deadline_date": "2027-09-22",
    "deadline_label": "22 September 2027, 17:00 (Brussels)",
    "status": "Forthcoming",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-01-circbio-09"
   },
   {
@@ -462,7 +462,7 @@
    "deadline_date": "2027-09-23",
    "deadline_label": "23 September 2027, 17:00 (Brussels)",
    "status": "Forthcoming",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-02"
   },
   {
@@ -473,7 +473,7 @@
    "deadline_date": "2027-09-23",
    "deadline_label": "23 September 2027, 17:00 (Brussels)",
    "status": "Forthcoming",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-05"
   },
   {
@@ -484,7 +484,7 @@
    "deadline_date": "2027-09-23",
    "deadline_label": "23 September 2027, 17:00 (Brussels)",
    "status": "Forthcoming",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-07"
   },
   {
@@ -495,7 +495,7 @@
    "deadline_date": "2027-09-23",
    "deadline_label": "23 September 2027, 17:00 (Brussels)",
    "status": "Forthcoming",
-   "verified_on": "2026-11-23",
+   "verified_on": "2026-11-30",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl6-2027-02-farm2fork-08"
   }
  ]
