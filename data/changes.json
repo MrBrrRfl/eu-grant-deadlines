@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-30",
+ "generated_at": "2026-12-09",
  "source": "European Commission, Funding & Tenders Portal, topicDetails JSON and weekly comparison against it — same data behind https://grantline.org/changes/",
- "row_count": 42,
+ "row_count": 57,
  "rows": [
   {
    "date": "2025-11-07",
@@ -464,6 +464,171 @@
    "after": "Closed",
    "changelog": "",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2026-step"
+  },
+  {
+   "date": "2026-12-07",
+   "date_precision": "detected_weekly",
+   "programme_code": "HORIZON-CL5-2026-11-D3-05",
+   "field": "stato",
+   "field_label": "Status",
+   "before": "Open",
+   "after": "Closed",
+   "changelog": "",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-05"
+  },
+  {
+   "date": "2026-12-07",
+   "date_precision": "detected_weekly",
+   "programme_code": "HORIZON-CL5-2026-11-D3-06",
+   "field": "stato",
+   "field_label": "Status",
+   "before": "Open",
+   "after": "Closed",
+   "changelog": "",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2026-11-d3-06"
+  },
+  {
+   "date": "2026-12-07",
+   "date_precision": "detected_weekly",
+   "programme_code": "HORIZON-CL5-2027-02-D2-05",
+   "field": "stato",
+   "field_label": "Status",
+   "before": "Forthcoming",
+   "after": "Open",
+   "changelog": "",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d2-05"
+  },
+  {
+   "date": "2026-12-07",
+   "date_precision": "detected_weekly",
+   "programme_code": "HORIZON-CL5-2027-02-D2-05",
+   "field": "changelog_n",
+   "field_label": "Official Work Programme correction",
+   "before": "0",
+   "after": "1",
+   "changelog": "The submission session is now available for: HORIZON-CL5-2027-02-D3-10, HORIZON-CL5-2027-02-D2-06, HORIZON-CL5-2027-02-D3-30, HORIZON-CL5-2027-02-D2-05, HORIZON-CL5-2027-02-D3-07, HORIZON-CL5-2027-02-D3-09, HORIZON-CL5-2027-02-D3-08, HORIZON-CL5-2027-02-D3-24, HORIZON-CL5-2027-02-D3-15, HORIZON-CL5-2027-02-D3-33",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d2-05"
+  },
+  {
+   "date": "2026-12-07",
+   "date_precision": "detected_weekly",
+   "programme_code": "HORIZON-CL5-2027-02-D2-06",
+   "field": "stato",
+   "field_label": "Status",
+   "before": "Forthcoming",
+   "after": "Open",
+   "changelog": "",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d2-06"
+  },
+  {
+   "date": "2026-12-07",
+   "date_precision": "detected_weekly",
+   "programme_code": "HORIZON-CL5-2027-02-D2-06",
+   "field": "changelog_n",
+   "field_label": "Official Work Programme correction",
+   "before": "0",
+   "after": "1",
+   "changelog": "The submission session is now available for: HORIZON-CL5-2027-02-D3-10, HORIZON-CL5-2027-02-D2-06, HORIZON-CL5-2027-02-D3-30, HORIZON-CL5-2027-02-D2-05, HORIZON-CL5-2027-02-D3-07, HORIZON-CL5-2027-02-D3-09, HORIZON-CL5-2027-02-D3-08, HORIZON-CL5-2027-02-D3-24, HORIZON-CL5-2027-02-D3-15, HORIZON-CL5-2027-02-D3-33",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d2-06"
+  },
+  {
+   "date": "2026-12-07",
+   "date_precision": "detected_weekly",
+   "programme_code": "HORIZON-CL5-2027-02-D3-07",
+   "field": "stato",
+   "field_label": "Status",
+   "before": "Forthcoming",
+   "after": "Open",
+   "changelog": "",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-07"
+  },
+  {
+   "date": "2026-12-07",
+   "date_precision": "detected_weekly",
+   "programme_code": "HORIZON-CL5-2027-02-D3-07",
+   "field": "changelog_n",
+   "field_label": "Official Work Programme correction",
+   "before": "0",
+   "after": "1",
+   "changelog": "The submission session is now available for: HORIZON-CL5-2027-02-D3-10, HORIZON-CL5-2027-02-D2-06, HORIZON-CL5-2027-02-D3-30, HORIZON-CL5-2027-02-D2-05, HORIZON-CL5-2027-02-D3-07, HORIZON-CL5-2027-02-D3-09, HORIZON-CL5-2027-02-D3-08, HORIZON-CL5-2027-02-D3-24, HORIZON-CL5-2027-02-D3-15, HORIZON-CL5-2027-02-D3-33",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-07"
+  },
+  {
+   "date": "2026-12-07",
+   "date_precision": "detected_weekly",
+   "programme_code": "HORIZON-CL5-2027-02-D3-24",
+   "field": "stato",
+   "field_label": "Status",
+   "before": "Forthcoming",
+   "after": "Open",
+   "changelog": "",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-24"
+  },
+  {
+   "date": "2026-12-07",
+   "date_precision": "detected_weekly",
+   "programme_code": "HORIZON-CL5-2027-02-D3-24",
+   "field": "changelog_n",
+   "field_label": "Official Work Programme correction",
+   "before": "0",
+   "after": "1",
+   "changelog": "The submission session is now available for: HORIZON-CL5-2027-02-D3-10, HORIZON-CL5-2027-02-D2-06, HORIZON-CL5-2027-02-D3-30, HORIZON-CL5-2027-02-D2-05, HORIZON-CL5-2027-02-D3-07, HORIZON-CL5-2027-02-D3-09, HORIZON-CL5-2027-02-D3-08, HORIZON-CL5-2027-02-D3-24, HORIZON-CL5-2027-02-D3-15, HORIZON-CL5-2027-02-D3-33",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-24"
+  },
+  {
+   "date": "2026-12-07",
+   "date_precision": "detected_weekly",
+   "programme_code": "HORIZON-CL5-2027-02-D3-30",
+   "field": "stato",
+   "field_label": "Status",
+   "before": "Forthcoming",
+   "after": "Open",
+   "changelog": "",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-30"
+  },
+  {
+   "date": "2026-12-07",
+   "date_precision": "detected_weekly",
+   "programme_code": "HORIZON-CL5-2027-02-D3-30",
+   "field": "changelog_n",
+   "field_label": "Official Work Programme correction",
+   "before": "0",
+   "after": "1",
+   "changelog": "The submission session is now available for: HORIZON-CL5-2027-02-D3-10, HORIZON-CL5-2027-02-D2-06, HORIZON-CL5-2027-02-D3-30, HORIZON-CL5-2027-02-D2-05, HORIZON-CL5-2027-02-D3-07, HORIZON-CL5-2027-02-D3-09, HORIZON-CL5-2027-02-D3-08, HORIZON-CL5-2027-02-D3-24, HORIZON-CL5-2027-02-D3-15, HORIZON-CL5-2027-02-D3-33",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-02-d3-30"
+  },
+  {
+   "date": "2026-12-07",
+   "date_precision": "detected_weekly",
+   "programme_code": "HORIZON-EIC-2027-DEFENCE-01",
+   "field": "stato",
+   "field_label": "Status",
+   "before": "Forthcoming",
+   "after": "Open",
+   "changelog": "",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2027-defence-01"
+  },
+  {
+   "date": "2026-12-07",
+   "date_precision": "detected_weekly",
+   "programme_code": "HORIZON-EIC-2027-DEFENCE-01",
+   "field": "changelog_n",
+   "field_label": "Official Work Programme correction",
+   "before": "0",
+   "after": "1",
+   "changelog": "The submission session is now available for: HORIZON-EIC-2027-DEFENCE-01",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2027-defence-01"
+  },
+  {
+   "date": "2026-12-07",
+   "date_precision": "detected_weekly",
+   "programme_code": "HORIZON-EIC-2027-PATHFINDEROPEN-two-stage",
+   "field": "changelog_n",
+   "field_label": "Official Work Programme correction",
+   "before": "2",
+   "after": "3",
+   "changelog": "There is a discrepancy between the text in the Work Programme (WP) and the submission system with respect to the name of the letter expected to be submitted by the applicants. The Work Programme asks for a \"Letter of commitment\" while the submission system looks for a \"Letter of intent\". As described in WP, we are asking for a Letter of commitment from each organisation an applicant plans to inclu [...]",
+   "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-eic-2027-pathfinderopen-two-stage"
   }
  ]
 }
