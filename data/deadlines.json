@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14",
+ "generated_at": "2026-12-15",
  "source": "European Commission, Funding & Tenders Portal — https://ec.europa.eu/info/funding-tenders/opportunities/portal/ (scheduling facts only: code, title, programme, deadline, status, verification date; no eligibility or consortium analysis)",
  "row_count": 45,
  "rows": [
@@ -351,8 +351,8 @@
    "programme_slug": "horizon-cluster-5",
    "deadline_date": "2027-04-14",
    "deadline_label": "14 April 2027, 17:00 (Brussels)",
-   "status": "Forthcoming",
-   "verified_on": "2026-12-14",
+   "status": "Open",
+   "verified_on": "2026-12-15",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-05"
   },
   {
@@ -362,8 +362,8 @@
    "programme_slug": "horizon-cluster-5",
    "deadline_date": "2027-04-14",
    "deadline_label": "14 April 2027, 17:00 (Brussels)",
-   "status": "Forthcoming",
-   "verified_on": "2026-12-14",
+   "status": "Open",
+   "verified_on": "2026-12-15",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-06"
   },
   {
@@ -373,8 +373,8 @@
    "programme_slug": "horizon-cluster-5",
    "deadline_date": "2027-04-14",
    "deadline_label": "14 April 2027, 17:00 (Brussels)",
-   "status": "Forthcoming",
-   "verified_on": "2026-12-14",
+   "status": "Open",
+   "verified_on": "2026-12-15",
    "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/horizon-cl5-2027-03-d5-18"
   },
   {
